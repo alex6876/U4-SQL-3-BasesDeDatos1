@@ -23,12 +23,9 @@ El trabajo consiste en tomar el proceso de normalizacion desde 0FN hasta 3FN par
 - Insertar nuevos registros de forma valida y ordenada.
 - Modificar y eliminar datos de manera controlada.
 
-<img width="407" height="107" alt="image" src="https://github.com/user-attachments/assets/833d0afd-b6ca-4b4a-b7f1-a774ec9e1807" />
 
 
 
 
-
-<img width="2048" height="6146" alt="carbon (1)" src="https://github.com/user-attachments/assets/26e09b3d-c9f5-445d-b7ee-1eefe5be26fe" />
 
 
