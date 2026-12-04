@@ -27,5 +27,6 @@ El trabajo consiste en tomar el proceso de normalizacion desde 0FN hasta 3FN par
 
 
 
+<img width="270" height="74" alt="image" src="https://github.com/user-attachments/assets/f541ae82-69e8-437c-a406-5f3c4a588107" />
 
 
